@@ -1,0 +1,11 @@
+subnet 192.168.96.0 netmask 255.255.240.0 {
+    # Anda bisa menggunakan range mana saja antara 192.168.96.1 - 192.168.111.254
+    range 192.168.100.10 192.168.100.50;
+    
+    # Sesuaikan dengan IP interface server/gateway Anda
+    option routers 192.168.100.1;
+    
+    option domain-name-servers 8.8.8.8, 8.8.4.4;
+    default-lease-time 600;
+    max-lease-time 7200;
+}
